@@ -8,7 +8,7 @@ use serde::{
 };
 
 use super::TokenizerImpl;
-use crate::added_vocabulary::AddedTokenWithId;
+use crate::vocab::added_vocabulary::AddedTokenWithId;
 use crate::{Decoder, Model, Normalizer, PostProcessor, PreTokenizer, TokenizerBuilder};
 
 static SERIALIZATION_VERSION: &str = "1.0";

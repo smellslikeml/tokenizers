@@ -1,4 +1,4 @@
-use crate::vocab_store::VocabStore;
+use super::vocab_store::VocabStore;
 
 #[derive(Clone, PartialEq, Debug, Default)]
 pub struct AddedTokenFlags {
